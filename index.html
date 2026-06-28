@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu cadastro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <table id="tabela-funcionarios">
+        <thead>
+            <tr>
+                <th>Id</th>
+                <th>Nome</th>
+                <th>CPF</th>
+                <th>Salário</th>
+                <th>Opções</th>
+            </tr>
+        </thead>
+        <tbody id="lista-funcionarios">
+        </tbody>
+    </table>
+    <div class="content-form">
+        <form id="cadastro-form" method="post">
+            <input type="hidden" name="id" id="id">
+            <div>
+                <label for="nome">Nome: <span>*</span></label>
+                <input type="text" id="nome" name="nome" required>
+            </div>
+
+            <div>
+                <label for="cpf">Cpf:<span>*</span></label>
+                <input type="text" id="cpf" name="cpf" required>
+            </div>
+
+            <div>
+                <label for="salario">Salário:<span>*</span></label>
+                <input type="text" id="salario" name="salario" required>
+            </div>
+            <input id="botao-cadastrar" type="submit" value="Cadastrar">
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

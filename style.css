@@ -1,0 +1,106 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#tabela-funcionarios{
+    width: 80%;
+    margin: 20px auto;
+}
+
+
+#tabela-funcionarios > thead > tr > th{
+    background-color: #149292;
+    color: white;
+    padding: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.content-form{
+    background-color: #c8e7e5;
+    padding: 30px;
+}
+
+
+#cadastro-form{
+    background-color: #c8e7e5;
+    width: 400px;
+    padding: 20px;
+    margin: 20px auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid rgba(119, 190, 190, 0.616);
+    border-radius: .5em;
+}
+
+
+#cadastro-form > div{
+    margin-bottom: 10px;
+    display: flex;
+    flex-direction: column;
+    width: 320px;
+}
+
+#cadastro-form > div > input{
+    padding: 5px;
+    border-radius: 5px;
+    border: 1px solid rgb(9, 150, 150);
+    
+}
+#cadastro-form > div > label{
+    margin-bottom: 5px;
+    font-size: 14px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(3, 71, 71);
+}
+
+#cadastro-form > div > label > span{
+    color: red;
+    font-size: 12px;
+}
+
+#cadastro-form #botao-cadastrar {
+    padding: 10px 20px;
+    background-color: #149292;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.btn-excluir{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #e26161;
+    color: rgb(253, 246, 246);
+    border: none;
+    border-radius:4px;
+    cursor: pointer;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 2px 2px;
+    width: 25px;
+}
+
+.btn-editar{
+    padding: .2em;
+    background-color: #e0af0d;
+    border-radius: 3px;
+}
+
+.box-opcoes{
+    display: flex;
+    flex-direction: row-reverse;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+}
+
+#tabela-funcionarios > tbody > tr > td{
+    padding: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+}
